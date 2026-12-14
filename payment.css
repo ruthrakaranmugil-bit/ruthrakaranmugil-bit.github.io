@@ -1,0 +1,23 @@
+.pay-wrap{max-width:1180px;margin:0 auto;padding:36px 28px 90px;display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.pay-left{display:grid;gap:22px}
+.pay-card{background:#f8f3e9;border:1px solid #d6cdb8;border-radius:6px;padding:24px;box-shadow:0 12px 30px #35433112;color:#2b3b30}
+.pay-card h1,.pay-card h2{font:500 28px/1.15 Georgia,serif;margin:6px 0 8px;color:#2c3b30}
+.pay-card p{color:#6f796d;font-size:13px;line-height:1.7;margin:0}
+.pay-card .eyebrow{color:#8a704f;margin-bottom:6px}
+.trip-sum{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center}
+.trip-img{height:150px;border-radius:5px;background-size:cover;background-position:center}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.chips span{background:#e8e2d5;color:#526b53;font-size:11px;font-weight:700;padding:6px 10px;border-radius:30px}
+.route-line{font-size:20px!important}.route-line i{color:#b87854;font-style:normal;margin:0 6px}
+.map-frame{width:100%;height:320px;border:1px solid #d2cbbb;border-radius:5px;margin:8px 0;background:#e8e2d5}
+.hint{font-size:11px!important}
+.pay-card .form-field label{color:#586653}
+.pay-card .form-field input{background:#fffaf1;color:#2b3b30;border:1px solid #c9c5b6;border-radius:4px}
+.pay-card .form-field input:focus{border-color:#526b53}
+.methods{display:flex;gap:10px;margin:10px 0}.methods label{display:flex;align-items:center;gap:7px;border:1px solid #c9c5b6;border-radius:4px;padding:9px 16px;font-size:12px;cursor:pointer;background:#fffaf1}
+.methods input{accent-color:#526b53}.hidden{display:none}
+.totals{border-top:1px solid #d6cdb8;margin-top:18px;padding-top:12px;display:grid;gap:8px;font-size:12px;color:#6f796d}
+.totals div{display:flex;justify-content:space-between}.totals b{color:#2c3b30}.totals .grand{font-size:16px;border-top:1px dashed #c9c5b6;padding-top:10px}.totals .grand b{font-size:20px;color:#526b53}
+.pay-btn{width:100%;margin-top:18px;padding:16px;font-size:14px}
+.success{text-align:center}.success .tick-big{width:64px;height:64px;border-radius:50%;background:#526b53;color:#fff;font-size:32px;display:grid;place-items:center;margin:6px auto 14px}
+.success .detail-list{text-align:left}.success .detail-list div{background:#e8e2d5;border:1px solid #d2cbbb;color:#687365}.success .detail-list b{color:#334336}
+@media(max-width:900px){.pay-wrap{grid-template-columns:1fr}.trip-sum{grid-template-columns:1fr}}

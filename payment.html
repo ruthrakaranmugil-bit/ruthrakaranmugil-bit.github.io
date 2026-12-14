@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex"><link rel="icon" href="favicon.svg" type="image/svg+xml"><title>Demo Payment | Mugi Holidays</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="payment.css"></head>
+<body>
+<header class="navbar"><a class="brand" href="index.html"><span class="brand-mark">✦</span> mugi <span>holidays</span></a><a class="text-link" href="index.html#world-wonders">← Back to wonders</a></header>
+<main class="pay-wrap" id="payMain">
+  <section class="pay-left">
+    <div class="pay-card trip-sum"><div class="trip-img" id="tripImg"></div><div>
+      <div class="eyebrow">YOUR SELECTED PACKAGE</div><h1 id="pkgTitle"></h1><p id="pkgSub"></p>
+      <div class="chips" id="pkgChips"></div></div></div>
+    <div class="pay-card"><div class="eyebrow">WHERE YOU'RE GOING</div><h2 id="routeLine" class="route-line"></h2>
+      <iframe id="mapFrame" class="map-frame" title="Trip location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a id="openMaps" class="map-link" target="_blank" rel="noopener">↗ Open in Google Maps</a>
+      <p class="hint">Enter your starting location on the right and the map will show your route to the destination. Internet needed for the map.</p></div>
+  </section>
+  <section class="pay-card pay-right" id="payPanel">
+    <div class="eyebrow">DEMO CHECKOUT</div><h2>Traveller details & payment</h2>
+    <div class="notice">Demo only — no real payment is taken. Please don't enter real card, UPI or bank details.</div>
+    <form id="payForm">
+      <div class="form-row"><div class="form-field"><label>Full name</label><input id="pname" required placeholder="Your name"></div><div class="form-field"><label>Phone</label><input id="pphone" required type="tel" placeholder="+91"></div></div>
+      <div class="form-row"><div class="form-field"><label>Travel date</label><input id="pdate" required type="date"></div><div class="form-field"><label>Travellers</label><input id="people" required type="number" min="1" max="20" value="2"></div></div>
+      <div class="form-field"><label>Your starting location (pickup)</label><input id="pickup" required placeholder="e.g. Thoothukudi, Tamil Nadu"></div>
+      <div class="eyebrow" style="margin-top:20px">PAYMENT METHOD (DEMO)</div>
+      <div class="methods"><label><input type="radio" name="m" value="card" checked> Card</label><label><input type="radio" name="m" value="upi"> UPI</label></div>
+      <div id="mCard"><div class="form-field"><label>Card number (dummy)</label><input autocomplete="off" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000"></div>
+        <div class="form-row"><div class="form-field"><label>Expiry</label><input autocomplete="off" maxlength="5" placeholder="MM/YY"></div><div class="form-field"><label>CVV</label><input autocomplete="off" maxlength="3" placeholder="•••"></div></div></div>
+      <div id="mUpi" class="hidden"><div class="form-field"><label>UPI ID (dummy)</label><input autocomplete="off" placeholder="name@upi"></div></div>
+      <div class="totals"><div><span id="sumLine"></span><b id="sub"></b></div><div><span>GST (5%)</span><b id="gst"></b></div><div class="grand"><span>Total</span><b id="total"></b></div></div>
+      <button class="primary-btn pay-btn" id="payBtn" type="submit"></button>
+    </form>
+  </section>
+</main>
+<script src="wonders-data.js"></script><script src="packages-data.js"></script><script src="photos.js"></script><script src="payment.js"></script><script src="cursor.js"></script>
+</body></html>
